@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Custom theme configuration (Tailwind CSS v4) */
+@theme {
+  /* Background colors */
+  --color-background: #0a0a0a;
+  --color-background-secondary: #121212;
+
+  /* Purple palette */
+  --color-purple: #7c3aed;
+  --color-purple-light: #a855f7;
+  --color-purple-dark: #6d28d9;
+  --color-purple-glow: rgba(124, 58, 237, 0.4);
+
+  /* Backdrop blur */
+  --backdrop-blur-glass: 16px;
+
+  /* Font family */
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+/* CSS variables for use outside Tailwind utilities */
+:root {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #121212;
+  --purple-default: #7c3aed;
+  --purple-light: #a855f7;
+  --purple-dark: #6d28d9;
+  --purple-glow: rgba(124, 58, 237, 0.4);
+}
+
+/* Base dark mode styles */
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: 
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 80% 60%, rgba(124, 58, 237, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse 50% 30% at 10% 90%, rgba(168, 85, 247, 0.06) 0%, transparent 50%),
+    linear-gradient(180deg, #0a0a0a 0%, #121212 30%, #1a1a2e 60%, #121212 80%, #0a0a0a 100%);
+  background-attachment: fixed;
+  color: #e5e7eb;
+  font-family: var(--font-sans, "Inter", system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Glassmorphism utility classes */
+.glass-card {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+}
